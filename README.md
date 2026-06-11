@@ -7,8 +7,9 @@
 3. Compile the PDF
 4. Edit the introduction
 5. Edit the equation
-6. Commit your changes
-7. Push your changes
+6. Add yourself to the table
+7. Commit your changes
+8. Push your changes
 
 ## Useful Commands
 
